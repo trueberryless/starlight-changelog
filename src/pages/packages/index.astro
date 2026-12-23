@@ -1,8 +1,7 @@
 ---
-import { getPackages, getReleaseDate } from "../../libs/release";
-
 import FormattedDate from "../../components/FormattedDate.astro";
 import Layout from "../../layouts/Layout.astro";
+import { getPackages, getReleaseDate } from "../../libs/release";
 
 const packages = await getPackages();
 ---

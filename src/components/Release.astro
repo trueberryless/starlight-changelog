@@ -3,12 +3,11 @@ import { Image } from "astro:assets";
 import { render } from "astro:content";
 
 import {
+  type Release,
   getReleaseDate,
   getReleaseImage,
   getReleasePath,
-  type Release,
 } from "../libs/release";
-
 import FormattedDate from "./FormattedDate.astro";
 
 interface Props {

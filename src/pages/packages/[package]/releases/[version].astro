@@ -1,14 +1,13 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
 
+import ReleaseDetail from "../../../../components/ReleaseDetail.astro";
+import Layout from "../../../../layouts/Layout.astro";
 import {
   isStarlightPackage,
   packageNameToSlug,
 } from "../../../../libs/package";
 import { getReleaseDescription, getReleases } from "../../../../libs/release";
-
-import ReleaseDetail from "../../../../components/ReleaseDetail.astro";
-import Layout from "../../../../layouts/Layout.astro";
 
 export const getStaticPaths = (async () => {
   const releases = await getReleases();

@@ -19,6 +19,6 @@ The search index is generated at build time, so search is only available after r
 
 ## License
 
-Licensed under the MIT License, Copyright © trueberryless.
+Licensed under the MIT license, Copyright © trueberryless.
 
 See [LICENSE](https://github.com/trueberryless/starlight-changelog/blob/main/LICENSE) for more information.
