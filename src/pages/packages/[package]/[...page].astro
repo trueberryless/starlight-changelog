@@ -1,11 +1,10 @@
 ---
 import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
 
-import { isStarlightPackage } from "../../../libs/package";
-import { getPackages, RELEASES_PER_PAGE } from "../../../libs/release";
-
 import Timeline from "../../../components/Timeline.astro";
 import Layout from "../../../layouts/Layout.astro";
+import { isStarlightPackage } from "../../../libs/package";
+import { RELEASES_PER_PAGE, getPackages } from "../../../libs/release";
 
 export const getStaticPaths = (async ({ paginate }) => {
   const packages = await getPackages();

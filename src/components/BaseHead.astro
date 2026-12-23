@@ -1,10 +1,9 @@
 ---
+import "../styles/global.scss";
 import { Font } from "astro:assets";
 import { ClientRouter } from "astro:transitions";
 
 import { SiteDescription, SiteTitle } from "../consts";
-import "../styles/global.scss";
-
 import SEO, { type Props as SEOProps } from "./SEO.astro";
 
 export type Props = Partial<SEOProps>;
