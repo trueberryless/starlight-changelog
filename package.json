@@ -1,10 +1,18 @@
 {
   "name": "starlight-changelog",
   "version": "0.0.0",
-  "license": "MIT",
-  "description": "View the latest releases of the @astrojs/starlight package on a beautiful website.",
-  "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
   "private": true,
+  "description": "View the latest releases of the @astrojs/starlight package on a beautiful website.",
+  "homepage": "https://starlight-changelog.netlify.app/",
+  "bugs": {
+    "url": "https://github.com/trueberryless/starlight-changelog/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trueberryless/starlight-changelog.git"
+  },
+  "license": "MIT",
+  "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
   "type": "module",
   "scripts": {
     "astro": "astro",
@@ -25,21 +33,15 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
     "@types/node": "^24.19.0",
     "pagefind": "^1.5.2",
-    "prettier": "^3.9.9",
-    "prettier-plugin-astro": "^1.1.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
     "typescript": "^6.0.3"
   },
   "packageManager": "pnpm@12.6.0",
   "engines": {
     "node": ">=22.12.0"
-  },
-  "homepage": "https://starlight-changelog.netlify.app",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/trueberryless/starlight-changelog.git"
-  },
-  "bugs": "https://github.com/trueberryless/starlight-changelog/issues"
+  }
 }
