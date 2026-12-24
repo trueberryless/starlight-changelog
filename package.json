@@ -19,7 +19,7 @@
     "build": "astro build",
     "check": "astro check",
     "dev": "astro dev",
-    "format": "prettier . --write --cache --ignore-unknown",
+    "format": "oxfmt --write .",
     "preview": "astro preview",
     "start": "astro dev"
   },
@@ -33,11 +33,9 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "@trivago/prettier-plugin-sort-imports": "7.0.0",
     "@types/node": "^24.19.0",
+    "oxfmt": "^0.84.0",
     "pagefind": "^1.5.2",
-    "prettier": "3.10.3",
-    "prettier-plugin-astro": "1.1.2",
     "typescript": "^6.0.3"
   },
   "packageManager": "pnpm@12.6.0",

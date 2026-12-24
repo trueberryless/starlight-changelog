@@ -1,4 +1,4 @@
 [build]
-  command = "pnpm build"
-  publish = "dist"
-  ignore = "exit 1"
+command = "pnpm build"
+publish = "dist"
+ignore = "exit 1"
