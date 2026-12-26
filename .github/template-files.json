@@ -1,5 +1,5 @@
 {
-  "commit": "7302f53df7fb5d5355e4d7a22922a9eb4a01f61a",
+  "commit": "ad54d108801643cbc3d01770d6ebd27d702b5e77",
   "files": {
     ".github/labeler.yaml": "sha256-LfdhGvq9Ep5jXLNf+QoOgw1ixSgeBEwapqaN/CwIK/o=",
     ".github/renovate.json": "sha256-ft72RB3+w4SAOGPR4Oup/9VigZBwTgzw2SaC17IwIHs=",
@@ -10,6 +10,7 @@
     ".gitignore": "sha256-9y5411lMfXJO/wqiRqIgs/1mpWkidX5aUQs0VJq7a+c=",
     ".node-version": "sha256-xK3i5mBp6Z+68HP9ed8s4kMC5fWWVCO89e0E4QIvkdQ=",
     ".oxfmtrc.json": "sha256-H6XurqcwPQ8800NgssjxtuKNmiYIHbABPKebstyTGh8=",
+    "AGENTS.md": "sha256-CYDhzHY9lfvOrs//X43Z5pftirkvHzYJ2Z5Elt3V/Z4=",
     "LICENSE": "sha256-0NdGJKG3ZrNyRaAQ63O5pbaAr5kmE4dw0CzZpgLcJbg=",
     "package.json": "sha256-AvRBe1+KwpsdyDxDAsXdBzQasq3af9RZ1qOESrqSxnU=",
     "pnpm-workspace.yaml": "sha256-vQoGTQhz9o61AFD0iRbVaXiGj51/OoKQrmLArC+M6b0=",
